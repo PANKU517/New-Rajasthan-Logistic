@@ -1,0 +1,676 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>New Rajasthan Logistic</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+:root{--bg:#FFFFFF;--soft:#F5F5F2;--ink:#0B2A4A;--muted:#5B5B5B;--line:#E3E3DE;--brand:#1565C0;--brand-soft:#E8F1FD;--ok:#1E7B4F;--ok-bg:#E6F4EC;--err:#B3261E;--err-bg:#FCE8E6;color-scheme:light}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:16px;line-height:1.5;min-height:100%}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:20;background:var(--bg)}
+h1,h2,h3,h4{margin:0;line-height:1.15;letter-spacing:-0.01em;text-wrap:balance}
+h1{font-size:clamp(32px,4.6vw,52px);font-weight:800}
+h2{font-size:clamp(26px,3vw,36px);font-weight:800}
+h3{font-size:20px;font-weight:700}
+p{margin:0}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.wrap{max-width:1200px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.muted{color:var(--muted)}
+.small{font-size:14px}
+.center{text-align:center}
+.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.between{justify-content:space-between}
+.block{display:flex;width:100%;justify-content:center}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.ok-text{color:var(--ok);font-weight:600}
+.err-text{color:var(--err)}
+.price{font-weight:800;font-variant-numeric:tabular-nums;font-size:20px}
+.pill{font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px;background:var(--soft);border:1px solid var(--line);white-space:nowrap}
+.pill-ok{background:var(--ok-bg);color:var(--ok);border-color:transparent}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:999px;border:2px solid transparent;font-weight:700;text-decoration:none;cursor:pointer;background:var(--ink);color:#fff;white-space:nowrap}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn-dark{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn-brand{background:var(--brand);color:#fff;border-color:var(--brand)}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--ink)}
+.btn-ghost-dark{background:transparent;color:var(--ink);border-color:var(--ink)}
+
+/* header */
+.site-head{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:12px;min-height:68px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;text-decoration:none}
+.logo-mark{width:36px;height:36px;border-radius:10px;background:var(--brand);color:#fff;display:grid;place-items:center;font-size:15px;font-weight:800}
+.menu-btn{margin-left:auto;min-height:44px;padding:0 16px;border:2px solid var(--ink);background:#fff;border-radius:999px;font-weight:700;cursor:pointer}
+.nav{display:none;flex-wrap:wrap;gap:4px 24px}
+.nav a{text-decoration:none;font-weight:600;padding:10px 0;border-bottom:3px solid transparent}
+.nav a.active{border-bottom-color:var(--brand)}
+.nav.open{display:flex;width:100%;flex-direction:column;gap:0}
+.head-actions{display:none;gap:8px;align-items:center;flex-wrap:wrap}
+.nav.open + .head-actions{display:flex;width:100%;padding-bottom:8px}
+@media (min-width:900px){
+  .nav{display:flex;margin-left:24px;width:auto}
+  .nav.open{width:auto;flex-direction:row}
+  .menu-btn{display:none}
+  .head-actions{display:flex;margin-left:auto;width:auto}
+  .nav.open + .head-actions{width:auto;padding-bottom:0}
+}
+</style>
+</head>
+<body>
+<header class="site-head" id="head"></header>
+<main id="main"></main>
+<footer class="site-foot" id="foot"></footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<style>
+/* home */
+.hero{background:var(--brand);color:#fff;padding-top:56px;padding-bottom:64px}
+.hero .eyebrow{color:#E8F1FD}
+.hero-in{display:flex;flex-direction:column;gap:20px;max-width:880px}
+.lead{font-size:20px;max-width:640px;color:#E8F1FD}
+.search-bar{display:grid;grid-template-columns:1fr 1fr auto;gap:8px;background:#fff;padding:8px;border-radius:18px;max-width:760px}
+.search-bar input{color:var(--ink);min-height:48px;border:0;border-radius:12px;padding:0 14px;background:var(--soft);min-width:0;width:100%}
+.hero .btn-ghost-dark{color:#fff;border-color:#fff}
+.hero-links{display:flex;gap:10px;flex-wrap:wrap}
+@media (max-width:640px){.search-bar{grid-template-columns:1fr}}
+.sec{padding-top:64px;padding-bottom:64px}
+.sec-head{display:flex;flex-direction:column;gap:10px;margin-bottom:28px;max-width:680px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.num{width:36px;height:36px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800}
+.band{background:var(--ink);color:#fff;padding-top:48px;padding-bottom:48px}
+.band .wrap{display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.band p{color:#D9D9D9;max-width:640px;margin-top:10px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.link-more{display:inline-block;margin-top:20px;font-weight:700}
+.meta{color:var(--muted);font-size:15px}
+.load-row{display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;text-decoration:none;color:inherit}
+.load-row:hover{border-color:var(--ink)}
+.load-row.sel{border:2px solid var(--ink);padding:17px;background:var(--brand-soft)}
+
+/* page heads and loads */
+.page-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;padding-top:36px;padding-bottom:20px}
+.page-head p{margin-top:6px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding-bottom:20px}
+.search-wrap{flex:1 1 360px;min-width:0}
+.search-wrap input{width:100%;min-height:50px;border:1px solid #BDBDB6;border-radius:999px;padding:0 20px;background:#fff;font-size:16px}
+.tools select{min-height:50px;border:1px solid #BDBDB6;border-radius:999px;padding:0 16px;background:#fff}
+.loads-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px;align-items:start;padding-bottom:64px}
+.results{display:flex;flex-direction:column;gap:10px;margin-top:12px}
+.detail{position:sticky;top:88px}
+@media (max-width:900px){.loads-grid{grid-template-columns:1fr}.detail{position:static}}
+.detail-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:18px}
+.ask{display:flex;justify-content:space-between;align-items:center;background:var(--soft);border-radius:12px;padding:16px 18px}
+.ask strong{font-size:28px;font-weight:800;font-variant-numeric:tabular-nums}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.chip{font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--ok-bg);color:var(--ok)}
+.contact,.offer{display:flex;flex-direction:column;gap:12px;border-top:1px solid var(--line);padding-top:18px}
+.stepper{display:flex;align-items:center;gap:12px}
+.stepper strong{flex:1;text-align:center;font-size:28px;font-weight:800;font-variant-numeric:tabular-nums}
+.step{width:48px;height:48px;border-radius:50%;border:1px solid #BDBDB6;background:#fff;font-size:24px;cursor:pointer}
+.sent{background:var(--ok-bg);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.empty{padding:28px;border:1px dashed #BDBDB6;border-radius:14px;color:var(--muted)}
+.seg{display:inline-flex;border:1px solid var(--ink);border-radius:999px;overflow:hidden}
+.seg button{border:0;background:#fff;padding:10px 16px;min-height:44px;font-weight:600;cursor:pointer}
+.seg button.on{background:var(--ink);color:#fff}
+.plan-switch{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+
+/* post */
+.tabs{display:flex;gap:8px;border-bottom:1px solid var(--line);margin-top:24px;margin-bottom:24px}
+.tabs button{border:0;background:none;padding:12px 4px;min-height:44px;font-weight:700;color:var(--muted);border-bottom:3px solid transparent;cursor:pointer;margin-right:16px}
+.tabs button.on{color:var(--ink);border-bottom-color:var(--ink)}
+.form-side{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:start}
+@media (max-width:900px){.form-side{grid-template-columns:1fr}}
+.form-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.field{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:15px}
+.field input,.field select{min-height:48px;border:1px solid #BDBDB6;border-radius:10px;padding:0 14px;background:#fff;font-weight:400;font-size:16px;width:100%}
+.check{display:flex;gap:10px;align-items:center;font-weight:600;min-height:44px}
+.alert{border-radius:12px;padding:14px 16px;font-weight:600}
+.alert.err{background:var(--err-bg);color:var(--err)}
+.alert ul{margin:6px 0 0;padding-left:18px;font-weight:500}
+.code{background:var(--soft);border-radius:12px;padding:14px;overflow-x:auto;font-size:14px;margin:0;white-space:pre}
+.dropzone{position:relative;border:2px dashed #9A9A94;border-radius:14px;padding:28px;text-align:center;cursor:pointer;display:block;background:#fff;font-weight:600}
+.dropzone:focus-within{outline:3px solid var(--ink)}
+.dropzone input{position:absolute;width:1px;height:1px;opacity:0}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:620px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--soft);font-weight:700}
+tr.bad td{background:#FFF7F6}
+.bulk{display:flex;flex-direction:column;gap:16px}
+
+/* plans */
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;padding-bottom:40px}
+.plan{display:flex;flex-direction:column;gap:18px}
+.plan.hot{border:2px solid var(--ink)}
+.price-big{font-size:44px;font-weight:800;font-variant-numeric:tabular-nums}
+.plan ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px;flex:1}
+.plan li{padding-left:24px;position:relative}
+.plan li::before{content:"";position:absolute;left:2px;top:8px;width:10px;height:6px;border-left:2px solid var(--ok);border-bottom:2px solid var(--ok);transform:rotate(-45deg)}
+.fine{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;border-top:1px solid var(--line);padding-top:28px;padding-bottom:64px;color:var(--muted);font-size:15px}
+
+/* trip */
+.trip-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:start;padding-bottom:64px}
+@media (max-width:900px){.trip-grid{grid-template-columns:1fr}}
+.status{border-radius:12px;padding:14px 16px;font-weight:600}
+.status.ok{background:var(--ok-bg);color:#14583A}
+.status.err{background:var(--err-bg);color:#8C1D18}
+.bar-track{height:8px;border-radius:4px;background:var(--line);overflow:hidden}
+.bar-track span{display:block;height:100%;background:var(--ink)}
+.map{border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.map svg{display:block;width:100%;height:auto}
+.timeline{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px}
+.timeline li{display:flex;gap:12px;align-items:flex-start}
+.dot{width:14px;height:14px;border-radius:50%;border:2px solid #9A9A94;margin-top:5px;flex:none}
+.dot.done{background:var(--ok);border-color:var(--ok)}
+.dot.now{background:var(--brand);border-color:var(--ink)}
+
+/* auth */
+.auth{padding-top:48px;padding-bottom:72px}
+.auth-card{max-width:480px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:18px}
+.auth-card.center{text-align:center;align-items:center}
+.stack{display:flex;flex-direction:column;gap:14px}
+fieldset.roles{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+legend{font-weight:700;padding:0;margin-bottom:6px}
+.role{display:flex;gap:12px;align-items:flex-start;border:1px solid #BDBDB6;border-radius:12px;padding:14px;cursor:pointer;min-height:44px}
+.role input{margin-top:4px;width:18px;height:18px;accent-color:#111}
+.role small{display:block;color:var(--muted);font-size:14px}
+.role:has(input:checked){border:2px solid var(--ink);background:var(--brand-soft)}
+.spinner{width:44px;height:44px;border-radius:50%;border:4px solid var(--line);border-top-color:var(--ink);animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.spinner{animation-duration:3s}}
+
+/* footer and toast */
+.site-foot{background:var(--ink);color:#E9E9E9;padding-top:48px;padding-bottom:28px;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}
+.site-foot .logo-mark{background:var(--brand);color:#fff}
+.site-foot h4{font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:#BDBDBD;margin-bottom:10px}
+.site-foot a{display:block;padding:5px 0;color:#fff;text-decoration:none}
+.site-foot p{color:#CFCFCF;margin-top:12px;max-width:340px}
+.legal{margin-top:36px;padding-top:20px;border-top:1px solid #333;font-size:14px;color:#BDBDBD}
+.toast{position:fixed;left:50%;bottom:max(20px,env(safe-area-inset-bottom,0px));transform:translate(-50%,160%);background:var(--ink);color:#fff;padding:14px 20px;border-radius:12px;font-weight:600;transition:transform .25s;max-width:calc(100% - 32px);z-index:30;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.toast.show{transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){.toast{transition:none}}
+</style>
+<script>
+const TRUCKS=['Open 24 ft','Open 32 ft','Closed container','Trailer 40 ft'];
+const ROLES=[
+  {id:'broker',name:'Broker or shipper',sub:'I post loads and need trucks'},
+  {id:'owner',name:'Truck owner or transporter',sub:'I have trucks and take loads'},
+  {id:'driver',name:'Driver',sub:'I drive and take trips'}
+];
+const TEMPLATE='pickup_city,drop_city,material,weight_tonnes,truck_type,pickup_datetime,asking_rate_inr,negotiable\nLudhiana,Azadpur Delhi,Basmati rice,18,Open 32 ft,Tomorrow 6:00 AM,42000,yes';
+const SAMPLE_CSV=[
+  'pickup_city,drop_city,material,weight_tonnes,truck_type,pickup_datetime,asking_rate_inr,negotiable',
+  'Surat Gujarat,Nagpur Maharashtra,Polyester yarn,11,Closed container,8 Dec 7:00 AM,58500,yes',
+  'Kanpur,Patna,Cement bags,25,Trailer 40 ft,9 Dec 8:00 AM,46000,no',
+  'Bhopal,Lucknow,Soybean meal,16,Open 32 ft,9 Dec 6:00 AM,39000,yes',
+  'Chennai,Bengaluru,Electronics,6,Closed container,10 Dec 9:00 AM,22500,no',
+  'Mumbai,Pune,Furniture,4,Tanker,10 Dec 10:00 AM,15000,yes'
+].join('\n');
+let LOADS=[
+  {id:'L1',from:'Ludhiana, Punjab',to:'Azadpur, Delhi',material:'Basmati rice, bagged',weight:18,truck:'Open 32 ft',km:310,when:'Tomorrow, 6:00 AM',ask:42000,negotiable:true,broker:'Sharma Agro Traders',rating:4.6,trips:128,verified:['PAN verified','GSTIN active','Bank matched']},
+  {id:'L2',from:'Jalandhar, Punjab',to:'Mumbai (JNPT)',material:'Fabric rolls',weight:9,truck:'Closed container',km:1700,when:'7 Dec, 8:00 AM',ask:118000,negotiable:true,broker:'Doaba Textiles',rating:4.4,trips:61,verified:['PAN verified','GSTIN active']},
+  {id:'L3',from:'Ahmedabad, Gujarat',to:'Indore, MP',material:'Ceramic tiles',weight:14,truck:'Open 24 ft',km:400,when:'6 Dec, 8:00 PM',ask:31500,negotiable:false,broker:'Kathiawar Ceramics',rating:4.8,trips:203,verified:['PAN verified','GSTIN active','Bank matched']},
+  {id:'L4',from:'Amritsar, Punjab',to:'Jaipur, Rajasthan',material:'Packaged steel',weight:22,truck:'Trailer 40 ft',km:720,when:'8 Dec, 7:00 AM',ask:68000,negotiable:true,broker:'Majha Steel Traders',rating:4.2,trips:37,verified:['PAN verified','GSTIN active']},
+  {id:'L5',from:'Delhi',to:'Kolkata, WB',material:'Auto parts',weight:12,truck:'Closed container',km:1470,when:'9 Dec, 9:00 AM',ask:95000,negotiable:true,broker:'Capital Auto Spares',rating:4.5,trips:92,verified:['PAN verified','GSTIN active','Bank matched']},
+  {id:'L6',from:'Pune, Maharashtra',to:'Hyderabad, Telangana',material:'Sugar bags',weight:20,truck:'Open 32 ft',km:560,when:'10 Dec, 6:00 AM',ask:54000,negotiable:false,broker:'Deccan Food Logistics',rating:4.3,trips:74,verified:['PAN verified','GSTIN active']}
+];
+let uid=0;
+const S={route:'home',plan:'free',signedIn:false,authMode:'signin',authRole:'driver',authStep:1,menu:false,query:'',truck:'',sort:'',selected:'L1',offer:null,offerSent:null,postTab:'single',csvText:'',csvName:'',csvResult:null,gps:true,billing:'monthly'};
+
+const $=(s)=>document.querySelector(s);
+const esc=(s)=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const inr=(n)=>'₹'+Math.round(n).toLocaleString('en-IN');
+const plural=(n,w)=>n+' '+w+(n===1?'':'s');
+const defaultOffer=(ask)=>Math.round(ask*0.92/500)*500;
+const selLoad=()=>LOADS.find(x=>x.id===S.selected)||LOADS[0];
+const curOffer=()=>S.offer!=null?S.offer:defaultOffer(selLoad().ask);
+const roleName=(id)=>(ROLES.find(r=>r.id===id)||ROLES[2]).name;
+
+let toastTimer;
+function toast(msg){const t=$('#toast');t.textContent=msg;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),3200);}
+
+const ROUTES=['home','loads','post','plans','signin','trip'];
+const current=()=>{const h=location.hash.replace('#','');return ROUTES.includes(h)?h:'home';};
+function go(r){if(location.hash==='#'+r){render();}else{location.hash=r;}}
+
+/* CSV parsing and validation */
+function parseCSV(text){
+  const rows=[];let row=[],cell='',q=false;
+  for(let i=0;i<text.length;i++){
+    const c=text[i];
+    if(q){
+      if(c==='"'){if(text[i+1]==='"'){cell+='"';i++;}else{q=false;}}
+      else{cell+=c;}
+    }else if(c==='"'){q=true;}
+    else if(c===','){row.push(cell);cell='';}
+    else if(c==='\n'||c==='\r'){if(c==='\r'&&text[i+1]==='\n'){i++;}row.push(cell);rows.push(row);row=[];cell='';}
+    else{cell+=c;}
+  }
+  if(cell.length||row.length){row.push(cell);rows.push(row);}
+  return rows.filter(r=>r.some(x=>x.trim()!==''));
+}
+function validateLoad(o){
+  const e=[];
+  if(!o.pickup_city) e.push('Pickup city is missing');
+  if(!o.drop_city) e.push('Drop city is missing');
+  if(!o.material) e.push('Material is missing');
+  const w=Number(o.weight_tonnes);
+  if(!(w>=1&&w<=40)) e.push('Weight must be 1 to 40 tonnes');
+  if(!TRUCKS.includes(o.truck_type)) e.push('Truck type must be one of: '+TRUCKS.join(', '));
+  if(!o.pickup_datetime) e.push('Pickup date and time is missing');
+  const r=Number(o.asking_rate_inr);
+  if(!(r>=500&&Number.isInteger(r))) e.push('Rate must be a whole number of at least 500, without commas');
+  return e;
+}
+function buildCsv(){
+  const rows=parseCSV(S.csvText||'');
+  if(!rows.length) return {error:'The file is empty.'};
+  const head=rows[0].map(h=>h.trim().toLowerCase().replace(/\s+/g,'_'));
+  const need=['pickup_city','drop_city','material','weight_tonnes','truck_type','pickup_datetime','asking_rate_inr'];
+  const missing=need.filter(k=>!head.includes(k));
+  if(missing.length) return {error:'Missing column'+(missing.length>1?'s':'')+': '+missing.join(', ')+'. Check the template above.'};
+  const items=rows.slice(1).map((r,idx)=>{
+    const obj={};head.forEach((h,j)=>{obj[h]=(r[j]==null?'':r[j]).trim();});
+    return {line:idx+2,row:obj,errors:validateLoad(obj)};
+  });
+  return {items:items};
+}
+function toLoad(r){
+  uid+=1;
+  return {id:'U'+uid,from:r.pickup_city,to:r.drop_city,material:r.material,weight:Number(r.weight_tonnes),truck:r.truck_type,km:0,when:r.pickup_datetime,ask:Number(r.asking_rate_inr),negotiable:/^(y|yes|true|1)$/i.test(String(r.negotiable||'').trim()),broker:'You (demo account)',rating:0,trips:0,verified:['Posted by you']};
+}
+</script>
+<script>
+function header(){
+  const link=(r,label)=>'<a href="#'+r+'"'+(S.route===r?' class="active" aria-current="page"':'')+'>'+label+'</a>';
+  const planPill='<span class="pill'+(S.plan==='paid'?' pill-ok':'')+'">'+(S.plan==='paid'?'Plan active':'Free plan')+'</span>';
+  const acct=S.signedIn
+    ? '<span class="pill">Verified · '+esc(roleName(S.authRole))+'</span>'+planPill+'<button class="btn btn-ghost" type="button" data-action="signout">Sign out</button>'
+    : planPill+'<a class="btn btn-ghost" href="#signin" data-signup="signin">Sign in</a><a class="btn btn-dark" href="#signin" data-signup="signup">Sign up</a>';
+  return '<div class="wrap bar">'
+    +'<a href="#home" class="logo" aria-label="New Rajasthan Logistic home"><span class="logo-mark" aria-hidden="true">NRL</span><span>New Rajasthan Logistic</span></a>'
+    +'<button class="menu-btn" type="button" aria-expanded="'+S.menu+'" aria-controls="nav" data-action="menu">'+(S.menu?'Close':'Menu')+'</button>'
+    +'<nav id="nav" class="nav'+(S.menu?' open':'')+'" aria-label="Main">'+link('loads','Find loads')+link('post','Post a load')+link('trip','Track trip')+link('plans','Plans')+'</nav>'
+    +'<div class="head-actions">'+acct+'</div>'
+    +'</div>';
+}
+function footer(){
+  return '<div class="wrap foot-grid">'
+    +'<div><div class="logo"><span class="logo-mark" aria-hidden="true">NRL</span><span>New Rajasthan Logistic</span></div><p>Connects verified brokers, transporters and drivers for truck loads across India.</p></div>'
+    +'<div><h4>Product</h4><a href="#loads">Find loads</a><a href="#post">Post a load</a><a href="#trip">Track trip</a><a href="#plans">Plans</a></div>'
+    +'<div><h4>Account</h4><a href="#signin">Sign in</a><a href="#signin" data-signup="signup">Create account</a><a href="#signin">DigiLocker verification</a></div>'
+    +'<div><h4>Help</h4><p>support@example.in</p><p>Prototype. Not a live service.</p></div>'
+    +'</div>'
+    +'<div class="wrap legal">New Rajasthan Logistic is a platform that connects parties. It does not carry freight, set the rate or handle freight payments. Loads, names, ratings and phone numbers in this prototype are sample data. © 2026 New Rajasthan Logistic.</div>';
+}
+
+function rowHTML(l){
+  const sel=S.selected===l.id;
+  return '<a class="load-row'+(sel?' sel':'')+'" href="#loads" data-action="pick" data-id="'+l.id+'"'+(sel?' aria-current="true"':'')+'>'
+    +'<div class="row between"><strong>'+esc(l.from)+' → '+esc(l.to)+'</strong><span class="price">'+inr(l.ask)+'</span></div>'
+    +'<div class="meta">'+esc(l.material)+' · '+l.weight+' t · '+esc(l.truck)+(l.km?' · '+l.km+' km':'')+(l.negotiable?' · negotiable':'')+'</div>'
+    +'<div class="meta">'+esc(l.when)+' · <span class="ok-text">'+esc(l.broker)+'</span></div>'
+    +'</a>';
+}
+
+const VIEWS={
+home(){
+  return '<section class="hero"><div class="wrap hero-in">'
+    +'<p class="eyebrow">Truck loads across India</p>'
+    +'<h1>Post a load. Get a verified truck.</h1>'
+    +'<p class="lead">Every broker, truck owner and driver signs in with DigiLocker before they can post or call. You agree the rate in rupees, then book.</p>'
+    +'<form class="search-bar" data-form="home-search" role="search">'
+    +'<label class="sr" for="hf">From city</label><input id="hf" name="from" placeholder="From city" autocomplete="off">'
+    +'<label class="sr" for="ht">To city</label><input id="ht" name="to" placeholder="To city" autocomplete="off">'
+    +'<button class="btn btn-dark" type="submit">Search loads</button>'
+    +'</form>'
+    +'<div class="hero-links"><a class="btn btn-ghost-dark" href="#post">Post a load</a><a class="btn btn-ghost-dark" href="#plans">See plans</a></div>'
+    +'</div></section>'
+    +'<section class="wrap sec"><div class="sec-head"><p class="eyebrow">How it works</p><h2>Three steps from load to delivery</h2></div>'
+    +'<div class="grid3">'
+    +'<div class="card"><span class="num">1</span><h3>Verify with DigiLocker</h3><p class="muted">Sign in once. You approve each document on DigiLocker, and we read only what you share.</p></div>'
+    +'<div class="card"><span class="num">2</span><h3>Post or find a load</h3><p class="muted">Post one load, or upload many from a CSV file. Filter by lane, truck type and sort by rate.</p></div>'
+    +'<div class="card"><span class="num">3</span><h3>Call, agree, book</h3><p class="muted">Call directly or send a counter-offer. A booked load gets a Trip ID and live GPS tracking.</p></div>'
+    +'</div></section>'
+    +'<section class="band"><div class="wrap"><div><h2>Verified before the first call</h2><p>Brokers: PAN, GSTIN and a bank name match. Truck owners: registration certificate, insurance, fitness, permit and PUC, with reminders before each one expires. Drivers: licence from DigiLocker and a selfie match.</p></div><a class="btn btn-brand" href="#signin">Start verification</a></div></section>'
+    +'<section class="wrap sec"><div class="sec-head"><p class="eyebrow">Open now</p><h2>Loads on the board</h2></div>'
+    +'<div class="cards">'+LOADS.slice(0,3).map(rowHTML).join('')+'</div>'
+    +'<a class="link-more" href="#loads">See all loads →</a></section>';
+},
+
+loads(){
+  return '<section class="wrap page-head"><div><h1>Find loads</h1><p class="muted">Search by city, material or broker. Sample data.</p></div>'
+    +'<div class="plan-switch"><span class="small muted">Demo plan</span><div class="seg" role="group" aria-label="Demo plan">'
+    +'<button type="button" data-action="plan" data-val="free" class="'+(S.plan==='free'?'on':'')+'" aria-pressed="'+(S.plan==='free')+'">Free</button>'
+    +'<button type="button" data-action="plan" data-val="paid" class="'+(S.plan==='paid'?'on':'')+'" aria-pressed="'+(S.plan==='paid')+'">Paid</button>'
+    +'</div></div></section>'
+    +'<section class="wrap tools">'
+    +'<div class="search-wrap"><label for="q" class="sr">Search loads</label><input id="q" type="search" value="'+esc(S.query)+'" placeholder="Search city, material or broker" data-input="q"></div>'
+    +'<label class="sr" for="truck">Truck type</label><select id="truck" data-change="truck"><option value="">All trucks</option>'+TRUCKS.map(t=>'<option'+(S.truck===t?' selected':'')+'>'+t+'</option>').join('')+'</select>'
+    +'<label class="sr" for="sort">Sort</label><select id="sort" data-change="sort">'
+    +[['','Newest first'],['low','Rate: low to high'],['high','Rate: high to low'],['km','Shortest distance']].map(o=>'<option value="'+o[0]+'"'+(S.sort===o[0]?' selected':'')+'>'+o[1]+'</option>').join('')
+    +'</select>'
+    +'<a class="btn btn-dark" href="#post">Post a load</a>'
+    +'</section>'
+    +'<section class="wrap loads-grid"><div><p id="count" class="small muted" aria-live="polite"></p><div id="results" class="results"></div></div>'
+    +'<aside id="detail" class="detail"></aside></section>';
+},
+
+post(){
+  const tab=S.postTab;
+  return '<section class="wrap page-head"><div><h1>Post a load</h1><p class="muted">Post one load, or upload many from a CSV file.</p></div></section>'
+    +'<section class="wrap">'
+    +'<div class="tabs" role="tablist">'
+    +'<button type="button" role="tab" aria-selected="'+(tab==='single')+'" class="'+(tab==='single'?'on':'')+'" data-action="post-tab" data-val="single">Single load</button>'
+    +'<button type="button" role="tab" aria-selected="'+(tab==='bulk')+'" class="'+(tab==='bulk'?'on':'')+'" data-action="post-tab" data-val="bulk">Bulk CSV upload</button>'
+    +'</div>'
+    +(tab==='single'?singleForm():bulkPanel())
+    +'</section>';
+},
+
+plans(){
+  const y=S.billing==='yearly';
+  const t=y?'₹4,990':'₹499', b=y?'₹9,990':'₹999', per=y?'per year':'per month';
+  const paid=S.plan==='paid';
+  const li=(items)=>'<ul>'+items.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>';
+  const btn=(label)=>'<button class="btn btn-dark block" type="button" data-action="choose-plan"'+(paid?' disabled':'')+'>'+(paid?'Current plan':label)+'</button>';
+  return '<section class="wrap page-head"><div><p class="eyebrow">Plans</p><h1>Pay for access. Not for freight.</h1><p class="muted">Reading loads is free. A plan unlocks phone numbers, offers and trip tracking. There is no commission on the rate.</p></div>'
+    +'<div class="plan-switch"><div class="seg" role="group" aria-label="Billing">'
+    +'<button type="button" data-action="billing" data-val="monthly" class="'+(!y?'on':'')+'" aria-pressed="'+(!y)+'">Monthly</button>'
+    +'<button type="button" data-action="billing" data-val="yearly" class="'+(y?'on':'')+'" aria-pressed="'+y+'">Yearly</button>'
+    +'</div><span class="small muted">Yearly is ten months\' price.</span></div></section>'
+    +'<section class="wrap plans">'
+    +'<div class="card plan"><div><h2 style="font-size:24px">Browse</h2><p class="muted">For anyone who wants to look first</p></div><div class="price-big">₹0</div>'+li(['Read every load, route and asking rate','DigiLocker verification','Verified badge on your profile'])+'<a class="btn btn-ghost block" href="#signin">Start free</a></div>'
+    +'<div class="card plan hot"><div><h2 style="font-size:24px">Transporter</h2><p class="muted">For truck owners, fleets and drivers</p></div><div><span class="price-big">'+t+'</span> <span class="muted">'+per+'</span></div>'+li(['Everything in Browse','Broker phone numbers on every load','Counter-offers in rupees','Trip ID, GPS sharing and delivery OTP','Reminders before documents expire'])+btn('Choose Transporter')+'</div>'
+    +'<div class="card plan"><div><h2 style="font-size:24px">Broker</h2><p class="muted">For brokers and shippers who post loads</p></div><div><span class="price-big">'+b+'</span> <span class="muted">'+per+'</span></div>'+li(['Everything in Browse','Post as many loads as you need','Loads shown to verified transporters','Transporter and driver phone numbers','Live tracking and an alert when GPS goes quiet'])+btn('Choose Broker')+'</div>'
+    +'</section>'
+    +'<section class="wrap fine"><div><strong style="color:var(--ink)">Do you take a commission?</strong><p>No. You pay the plan fee. The freight rate and its payment stay between the two parties.</p></div><div><strong style="color:var(--ink)">How do I pay?</strong><p>UPI, card or net banking, set up at launch. If a plan lapses, phone numbers and offers lock again.</p></div><div><p>Prices here are placeholders for the layout. Set your own before launch.</p></div></section>';
+},
+
+signin(){
+  if(S.signedIn){
+    return '<section class="wrap auth"><div class="auth-card center"><h1>You are signed in</h1><p class="muted">Verified as '+esc(roleName(S.authRole))+'. Your DigiLocker documents are current in this prototype.</p><div class="row" style="justify-content:center"><a class="btn btn-dark" href="#loads">Go to load board</a><button class="btn btn-ghost" type="button" data-action="signout">Sign out</button></div></div></section>';
+  }
+  if(S.authStep==='connecting'){
+    return '<section class="wrap auth"><div class="auth-card center"><div class="spinner" aria-hidden="true"></div><h1 style="font-size:26px">Connecting to DigiLocker</h1><p class="muted">Approve the request on DigiLocker. This prototype finishes on its own.</p></div></section>';
+  }
+  const up=S.authMode==='signup';
+  return '<section class="wrap auth"><div class="auth-card">'
+    +'<div class="seg" role="group" aria-label="Account"><button type="button" data-action="auth-mode" data-val="signin" class="'+(!up?'on':'')+'" aria-pressed="'+(!up)+'">Sign in</button><button type="button" data-action="auth-mode" data-val="signup" class="'+(up?'on':'')+'" aria-pressed="'+up+'">Create account</button></div>'
+    +'<h1 style="font-size:32px">'+(up?'Create your account':'Sign in')+'</h1>'
+    +'<p class="muted">'+(up?'Your name and mobile number are used for OTP. Identity checks run through DigiLocker.':'Use DigiLocker to sign in. We never see your DigiLocker password.')+'</p>'
+    +'<form id="authForm" class="stack">'
+    +(up?'<label class="field">Full name<input name="name" autocomplete="name" value="Gurpreet Singh"></label><label class="field">Mobile number<input name="mobile" inputmode="numeric" value="+91 98765 43210"></label>':'')
+    +'<fieldset class="roles"><legend>I am a</legend>'
+    +ROLES.map(r=>'<label class="role"><input type="radio" name="role" value="'+r.id+'" data-change="role"'+(S.authRole===r.id?' checked':'')+'><span><strong>'+r.name+'</strong><small>'+r.sub+'</small></span></label>').join('')
+    +'</fieldset>'
+    +'<button class="btn btn-brand block" type="submit">Continue with DigiLocker</button>'
+    +'</form>'
+    +'<p class="small muted">Aadhaar numbers are not stored. Documents are checked when you join and again when they expire.</p>'
+    +'</div></section>';
+},
+
+trip(){
+  const l=LOADS[0];
+  const gps=S.gps;
+  const marker=gps
+    ?'<g><circle cx="170" cy="150" r="22" fill="#1565C0" fill-opacity=".35"/><circle cx="170" cy="150" r="11" fill="#1565C0" stroke="#111" stroke-width="3"/></g>'
+    :'<g><circle cx="170" cy="150" r="26" fill="none" stroke="#B3261E" stroke-width="2" stroke-dasharray="4 4"/><circle cx="170" cy="150" r="11" fill="#8A948D" stroke="#111" stroke-width="3"/><text x="118" y="196" font-size="13" font-weight="700" fill="#8C1D18">Last seen near Ambala</text></g>';
+  const svg='<svg viewBox="0 0 350 220" role="img" aria-label="Route from Ludhiana toward Delhi. Truck '+(gps?'position is live':'last seen near Ambala')+'">'
+    +'<rect width="350" height="220" fill="#EEF1EA"/>'
+    +'<path d="M0 60H350M0 120H350M0 180H350M70 0V220M140 0V220M210 0V220M280 0V220" stroke="#DCE2D6" stroke-width="1" fill="none"/>'
+    +'<path d="M30 190C90 170 120 200 170 150S290 110 325 40" fill="none" stroke="#FFFFFF" stroke-width="7"/>'
+    +'<path d="M30 190C90 170 120 200 170 150" fill="none" stroke="#111" stroke-width="5" stroke-linecap="round"/>'
+    +'<circle cx="30" cy="190" r="7" fill="#FFFFFF" stroke="#111" stroke-width="3"/><circle cx="325" cy="40" r="7" fill="#111"/>'
+    +'<text x="42" y="206" font-size="13" font-weight="700" fill="#111">Ludhiana</text><text x="246" y="28" font-size="13" font-weight="700" fill="#111">Delhi</text>'
+    +marker+'</svg>';
+  const step=(state,label,note)=>'<li><span class="dot'+(state==='done'?' done':state==='now'?' now':'')+'" aria-hidden="true"></span><div><strong>'+label+'</strong>'+(note?'<div class="small muted">'+note+'</div>':'')+'</div></li>';
+  return '<section class="wrap page-head"><div><p class="eyebrow">Trip ID TRP-LDH-0612-0482</p><h1>Track trip</h1><p class="muted">Each booked load gets a Trip ID. This shows a demo trip from Ludhiana to Delhi.</p></div></section>'
+    +'<section class="wrap trip-grid"><div class="card">'
+    +(gps?'<div class="status ok" role="status">GPS live. Updated 12 seconds ago.</div>':'<div class="status err" role="alert"><strong>GPS lost 6 minutes ago.</strong> Last seen near Ambala. The broker and our team have been alerted. Call the driver now.</div>')
+    +'<div class="map">'+svg+'</div>'
+    +'<div class="row between"><strong>'+esc(l.from)+' → '+esc(l.to)+'</strong><span class="muted small">148 km left</span></div>'
+    +'<div class="bar-track" aria-hidden="true"><span style="width:52%"></span></div>'
+    +'<div class="row between small muted"><span>Picked up 6:12 AM</span><span>Arrives about 2:40 PM</span></div>'
+    +'</div>'
+    +'<div class="card"><h3>Driver</h3><div class="row between"><div><strong>Gurpreet Singh</strong><div class="small muted">PB 10 AB 4521 · Open 32 ft</div></div><span class="chip">Licence verified</span></div>'
+    +'<h3 style="margin-top:8px">Progress</h3><ol class="timeline" style="padding:0;margin:0">'
+    +step('done','Booked','Offer accepted, Trip ID created')
+    +step('done','Driver accepted','Licence and selfie checked')
+    +step('done','Picked up','6:12 AM, Ludhiana')
+    +step('now','In transit',gps?'On route':'Signal lost, alert sent')
+    +step('','Delivered with OTP','Receiver gives the driver a 4-digit OTP')
+    +'</ol>'
+    +'<button class="btn btn-ghost block" type="button" data-action="gps">'+(gps?'Demo: switch GPS off':'Demo: switch GPS back on')+'</button>'
+    +'</div></section>';
+}
+};
+</script>
+<script>
+/* load board */
+function filtered(){
+  const q=S.query.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  let rows=LOADS.filter(l=>{
+    const hay=(l.from+' '+l.to+' '+l.material+' '+l.broker+' '+l.truck).toLowerCase();
+    if(!q.every(t=>hay.includes(t))) return false;
+    if(S.truck&&l.truck!==S.truck) return false;
+    return true;
+  });
+  if(S.sort==='low') rows=rows.slice().sort((a,b)=>a.ask-b.ask);
+  else if(S.sort==='high') rows=rows.slice().sort((a,b)=>b.ask-a.ask);
+  else if(S.sort==='km') rows=rows.slice().sort((a,b)=>(a.km||1e9)-(b.km||1e9));
+  return rows;
+}
+function detailHTML(){
+  const l=selLoad();
+  const paid=S.plan==='paid';
+  const offer=curOffer();
+  const diff=l.ask-offer;
+  const diffTxt=diff>0?inr(diff)+' below asking':(diff<0?inr(-diff)+' above asking':'Same as asking rate');
+  const ratingTxt=(l.rating?l.rating+' rating · ':'')+(l.trips?l.trips+' trips':'New on the platform');
+  let body='';
+  if(paid){
+    body+='<div class="offer">';
+    if(S.offerSent===l.id){
+      body+='<div class="sent"><strong>Offer of '+inr(offer)+' sent to '+esc(l.broker)+'.</strong><p class="small">They can accept, counter or call you. An accepted offer creates a Trip ID.</p><a class="btn btn-dark block" href="#trip">Open trip page</a></div>';
+    }else{
+      body+='<h3>Counter-offer</h3>'
+        +'<div class="stepper"><button class="step" type="button" data-action="offer-dn" aria-label="Lower offer by ₹500">−</button><strong aria-live="polite">'+inr(offer)+'</strong><button class="step" type="button" data-action="offer-up" aria-label="Raise offer by ₹500">+</button></div>'
+        +'<p class="small muted center">'+diffTxt+'</p>'
+        +'<button class="btn btn-dark block" type="button" data-action="send-offer">Send offer</button>';
+    }
+    body+='</div>';
+  }
+  return '<div class="detail-card">'
+    +'<p class="eyebrow">Load details</p>'
+    +'<h2 style="font-size:28px">'+esc(l.from)+' → '+esc(l.to)+'</h2>'
+    +'<p class="muted">'+esc(l.material)+' · '+l.weight+' t · '+esc(l.truck)+(l.km?' · '+l.km+' km':'')+' · '+esc(l.when)+'</p>'
+    +'<div class="ask"><span>Asking rate</span><strong>'+inr(l.ask)+'</strong></div>'
+    +'<div><strong>'+esc(l.broker)+'</strong><div class="small muted">'+ratingTxt+'</div>'
+    +'<div class="chips">'+l.verified.map(v=>'<span class="chip">'+esc(v)+'</span>').join('')+'</div></div>'
+    +'<div class="contact"><div class="row between"><span class="muted">Broker phone</span><strong>'+(paid?'+91 98765 43210':'+91 98•••• ••10')+'</strong></div>'
+    +(paid?'':'<a class="btn btn-brand block" href="#plans">Unlock phone numbers</a><p class="small muted">Browsing is free. A plan shows the number and lets you send offers.</p>')
+    +'</div>'
+    +body
+    +'</div>';
+}
+function updateLoads(){
+  const rows=filtered();
+  const c=$('#count');
+  if(c) c.textContent=plural(rows.length,'load')+' found'+(S.query?' for “'+S.query+'”':'');
+  $('#results').innerHTML=rows.length?rows.map(rowHTML).join(''):'<div class="empty"><strong>No loads match.</strong><p class="small">Try a city, a material, or clear the truck filter. You can also <a href="#post">post a load</a>.</p></div>';
+  $('#detail').innerHTML=detailHTML();
+}
+function updateDetail(){ $('#detail').innerHTML=detailHTML(); }
+
+/* post forms */
+function singleForm(){
+  return '<div class="form-side" style="margin-top:0"><form id="singleForm" class="card" novalidate>'
+    +'<h2 style="font-size:24px">Post one load</h2>'
+    +'<div class="form-grid">'
+    +'<label class="field">Pickup city<input name="from" value="Ludhiana, Punjab" required></label>'
+    +'<label class="field">Drop city<input name="to" value="Azadpur, Delhi" required></label>'
+    +'<label class="field">Material<input name="material" value="Basmati rice, bagged" required></label>'
+    +'<label class="field">Weight (tonnes)<input name="weight" type="number" min="1" max="40" value="18" required></label>'
+    +'<label class="field">Truck needed<select name="truck">'+TRUCKS.map(t=>'<option>'+t+'</option>').join('')+'</select></label>'
+    +'<label class="field">Pickup date and time<input name="when" value="Tomorrow, 6:00 AM" required></label>'
+    +'<label class="field">Asking rate (₹, no commas)<input name="rate" type="number" min="500" step="1" value="42000" required></label>'
+    +'<label class="check"><input name="negotiable" type="checkbox" checked> Rate is negotiable</label>'
+    +'</div>'
+    +'<p class="small muted">Your phone number is shown only to verified transporters with an active plan.</p>'
+    +'<div id="singleMsg" aria-live="polite"></div>'
+    +'<button class="btn btn-dark" type="submit">Post this load</button>'
+    +'</form>'
+    +'<aside class="card"><h3>Good to know</h3><p class="muted">Rates are in rupees with no commas. Negotiable loads show a "negotiable" tag on the load board.</p><p class="muted">Posted loads appear on the load board straight away in this prototype.</p></aside></div>';
+}
+function bulkPanel(){
+  return '<div class="bulk">'
+    +'<div class="card"><h3>1. Use this template</h3><p class="muted">The first row holds the column names. Add one load per row below it. Save the file as .csv.</p>'
+    +'<pre class="code" aria-label="CSV template">'+esc(TEMPLATE)+'</pre>'
+    +'<div class="row"><button class="btn btn-ghost" type="button" data-action="copy-tpl">Copy template</button><span id="copyMsg" class="small muted" aria-live="polite"></span></div></div>'
+    +'<div class="card"><h3>2. Upload your CSV</h3>'
+    +'<label class="dropzone"><input id="csvFile" type="file" accept=".csv,text/csv" data-change="csv"><span>Choose a .csv file</span></label>'
+    +'<div class="row"><button class="btn btn-ghost" type="button" data-action="sample-csv">Load a sample file instead</button><span class="small muted">Sample has five rows, one with an error.</span></div></div>'
+    +'<div class="card" id="csvPreview">'+csvPreviewHTML()+'</div>'
+    +'</div>';
+}
+function csvPreviewHTML(){
+  if(!S.csvResult) return '<h3>3. Check and post</h3><p class="muted">Upload a file to see every row checked here. Nothing is posted until you press the button.</p>';
+  if(S.csvResult.error) return '<h3>3. Check and post</h3><div class="alert err">'+esc(S.csvResult.error)+'</div>';
+  const items=S.csvResult.items;
+  const good=items.filter(i=>!i.errors.length).length;
+  return '<h3>3. Check and post</h3>'
+    +'<p class="muted"><strong style="color:var(--ink)">'+esc(S.csvName)+'</strong>: '+plural(items.length,'row')+', '+good+' ready, '+(items.length-good)+' need fixing.</p>'
+    +'<div class="table-wrap"><table><thead><tr><th>Row</th><th>Route</th><th>Material</th><th>Truck</th><th>Rate</th><th>Status</th></tr></thead><tbody>'
+    +items.map(i=>'<tr class="'+(i.errors.length?'bad':'')+'"><td>'+i.line+'</td><td>'+esc(i.row.pickup_city)+' → '+esc(i.row.drop_city)+'</td><td>'+esc(i.row.material)+'</td><td>'+esc(i.row.truck_type)+'</td><td>'+esc(i.row.asking_rate_inr)+'</td><td>'+(i.errors.length?'<span class="err-text">'+esc(i.errors.join('. '))+'</span>':'<span class="ok-text">Ready</span>')+'</td></tr>').join('')
+    +'</tbody></table></div>'
+    +'<div class="row" style="margin-top:16px"><button class="btn btn-dark" type="button" data-action="post-bulk"'+(good?'':' disabled')+'>Post '+plural(good,'load')+'</button><span class="small muted">Rows with errors are skipped. Fix them in your file and upload again.</span></div>';
+}
+function updateCsv(){ $('#csvPreview').innerHTML=csvPreviewHTML(); }
+</script>
+<script>
+function render(){
+  S.route=current();
+  $('#head').innerHTML=header();
+  $('#main').innerHTML=VIEWS[S.route]();
+  $('#foot').innerHTML=footer();
+  if(S.route==='loads') updateLoads();
+}
+
+document.addEventListener('click',async (e)=>{
+  const el=e.target.closest('[data-action],[data-signup]');
+  if(!el) return;
+  if(el.dataset.signup){
+    S.authMode=el.dataset.signup;
+    if(S.route==='signin'){ e.preventDefault(); render(); }
+    return;
+  }
+  const a=el.dataset.action;
+  switch(a){
+    case 'menu': S.menu=!S.menu; render(); break;
+    case 'pick':
+      S.selected=el.dataset.id; S.offer=null;
+      if(S.route==='loads'){ e.preventDefault(); updateLoads(); }
+      break;
+    case 'plan': S.plan=el.dataset.val; render(); break;
+    case 'offer-dn': S.offer=Math.max(500,curOffer()-500); updateDetail(); break;
+    case 'offer-up': S.offer=curOffer()+500; updateDetail(); break;
+    case 'send-offer':
+      S.offerSent=S.selected; updateDetail();
+      toast('Offer of '+inr(curOffer())+' sent to the broker.');
+      break;
+    case 'post-tab': S.postTab=el.dataset.val; render(); break;
+    case 'copy-tpl': {
+      const msg=$('#copyMsg');
+      try{ await navigator.clipboard.writeText(TEMPLATE); msg.textContent='Copied. Paste into Excel or Google Sheets, then save as .csv.'; }
+      catch(err){ msg.textContent='Copy is blocked here. Select the template text above and copy it.'; }
+      break;
+    }
+    case 'sample-csv':
+      S.csvText=SAMPLE_CSV; S.csvName='sample-loads.csv'; S.csvResult=buildCsv(); updateCsv();
+      toast('Sample loaded. Check the rows before posting.');
+      break;
+    case 'post-bulk': {
+      const good=((S.csvResult&&S.csvResult.items)||[]).filter(i=>!i.errors.length);
+      if(!good.length) break;
+      const added=good.map(i=>toLoad(i.row));
+      LOADS=added.concat(LOADS);
+      S.selected=added[0].id; S.csvResult=null; S.csvText=''; S.csvName=''; S.query=''; S.truck='';
+      toast(plural(added.length,'load')+' posted from CSV.');
+      go('loads');
+      break;
+    }
+    case 'auth-mode': S.authMode=el.dataset.val; render(); break;
+    case 'signout': S.signedIn=false; S.plan='free'; S.authStep=1; render(); toast('Signed out.'); break;
+    case 'choose-plan':
+      if(!S.signedIn){ toast('Sign in first, so your plan is tied to your verified account.'); go('signin'); break; }
+      S.plan='paid'; render(); toast('Plan active in this demo. Phone numbers and offers are unlocked.');
+      break;
+    case 'billing': S.billing=el.dataset.val; render(); break;
+    case 'gps': S.gps=!S.gps; render(); break;
+  }
+});
+
+document.addEventListener('submit',(e)=>{
+  e.preventDefault();
+  const f=e.target;
+  if(f.dataset.form==='home-search'){
+    const fd=new FormData(f);
+    S.query=[fd.get('from'),fd.get('to')].map(v=>String(v||'').trim()).filter(Boolean).join(' ');
+    S.truck=''; S.sort='';
+    go('loads');
+  }else if(f.id==='singleForm'){
+    const fd=new FormData(f);
+    const row={pickup_city:String(fd.get('from')||'').trim(),drop_city:String(fd.get('to')||'').trim(),material:String(fd.get('material')||'').trim(),weight_tonnes:fd.get('weight'),truck_type:fd.get('truck'),pickup_datetime:String(fd.get('when')||'').trim(),asking_rate_inr:fd.get('rate'),negotiable:fd.get('negotiable')?'yes':'no'};
+    const errs=validateLoad(row);
+    const msg=$('#singleMsg');
+    if(errs.length){
+      msg.innerHTML='<div class="alert err"><strong>Fix these before posting:</strong><ul>'+errs.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></div>';
+      return;
+    }
+    const l=toLoad(row);
+    LOADS=[l].concat(LOADS);
+    S.selected=l.id; S.query=''; S.truck=''; S.sort='';
+    toast('Load posted. It is now on the load board.');
+    go('loads');
+  }else if(f.id==='authForm'){
+    S.authStep='connecting'; render();
+    setTimeout(()=>{ S.authStep=1; S.signedIn=true; render(); toast('Verified with DigiLocker.'); },1600);
+  }
+});
+
+document.addEventListener('change',(e)=>{
+  const k=e.target.dataset&&e.target.dataset.change;
+  if(!k) return;
+  if(k==='truck'){ S.truck=e.target.value; updateLoads(); }
+  else if(k==='sort'){ S.sort=e.target.value; updateLoads(); }
+  else if(k==='role'){ S.authRole=e.target.value; }
+  else if(k==='csv'){
+    const file=e.target.files&&e.target.files[0];
+    if(!file) return;
+    const reader=new FileReader();
+    reader.onload=()=>{ S.csvText=String(reader.result||''); S.csvName=file.name; S.csvResult=buildCsv(); updateCsv(); };
+    reader.onerror=()=>{ S.csvResult={error:'The file could not be read. Try again or use the sample.'}; updateCsv(); };
+    reader.readAsText(file);
+  }
+});
+
+document.addEventListener('input',(e)=>{
+  if(e.target.dataset&&e.target.dataset.input==='q'){ S.query=e.target.value; updateLoads(); }
+});
+
+window.addEventListener('hashchange',()=>{ S.menu=false; render(); window.scrollTo(0,0); });
+render();
+</script>
+</body>
+</html>
+
+</body></html>
